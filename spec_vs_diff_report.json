@@ -1,0 +1,14 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-26T19:36:59.699Z",
+  "summary": "The diff shows that BookingForm.tsx has been updated with the new Web3Forms access key 'a776792c-b4a2-4639-94bb-b7fdb1e1b449' and uses the correct endpoint 'https://api.web3forms.com/submit'. The file summary confirms the live access key is in place. REQ-14 appears to be fully implemented.",
+  "missing_requirements": [],
+  "hallucinated_features": [],
+  "confidence": 0.95,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/components/BookingForm.tsx",
+    "project_state.json"
+  ]
+}

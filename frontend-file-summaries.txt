@@ -1,0 +1,15 @@
+{
+  "frontend/src/index.css": "Global styles defining the dark executive design system with OKLCH color tokens, Cormorant Garamond serif and Inter sans-serif font imports, fade-in animations, and utility classes for silver/beige accent colors.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with Cormorant Garamond serif and Inter sans-serif font families, executive color tokens, custom spacing, and shadow utilities.",
+  "frontend/src/hooks/useQueries.ts": "React Query hook for submitting enquiries to the backend via the submitEnquiry mutation with cache invalidation.",
+  "frontend/src/components/Navigation.tsx": "Sticky navigation bar with brand name, five nav links, scroll-triggered background transition from transparent to solid dark, and a mobile hamburger menu overlay.",
+  "frontend/src/components/Hero.tsx": "Full-viewport hero section with generated background image, dark gradient overlay, serif headline, subheadline (now using `text-foreground/75` for clear readability against the dark overlay), and two CTA buttons with subtle fade-in animations.",
+  "frontend/src/components/Services.tsx": "Services section with a 2×2 grid (single column on mobile) of four refined service blocks, each with a minimal icon, animated underline accent, heading, and one-sentence description.",
+  "frontend/src/components/Experience.tsx": "Centered \"The Experience\" section displaying five calm bullet points with symmetrical accent dashes in the executive dark aesthetic.",
+  "frontend/src/components/BookingForm.tsx": "Premium enquiry form that POSTs all fields directly to the Web3Forms API (https://api.web3forms.com/submit) using the live access key `a776792c-b4a2-4639-94bb-b7fdb1e1b449` to deliver submissions to hilinevoyager@gmail.com, with client-side validation, inline loading state, and a success/error message.",
+  "frontend/src/components/About.tsx": "Minimal About section with serif heading and the exact brand description paragraph, centered with generous whitespace.",
+  "frontend/src/components/Contact.tsx": "Contact section with three equal-width blocks for WhatsApp, email, and location, each with a minimal icon and clickable links.",
+  "frontend/src/components/FloatingWhatsApp.tsx": "Fixed bottom-right floating WhatsApp button using the brand green color, linking to the correct wa.me URL.",
+  "frontend/src/components/Footer.tsx": "Site footer with brand name, copyright year, and caffeine.ai attribution with UTM tracking.",
+  "frontend/src/App.tsx": "Root application component composing all page sections in order with the floating WhatsApp button rendered globally."
+}

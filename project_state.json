@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 9,
+  "summary": "Premium minimalist website for Hiline Voyager, a UAE-based private chauffeur and curated experiences brand targeting high-net-worth leisure travelers. Dark executive aesthetic with charcoal background, off-white typography, and silver/beige accents. Includes Hero, Services, Experience, Booking/Enquiry, About, and Contact sections.",
+  "architectural_notes": [
+    "Dark executive design: deep charcoal background, soft off-white text, silver/beige accents",
+    "Typography: clean serif headings, modern sans-serif body font",
+    "Tone: refined, seamless, discreet, curated — avoid flashy or sales-heavy language",
+    "Mobile optimized, minimal navigation, strong spacing, no clutter",
+    "Enquiry-based system (not instant booking); confirmation message after form submit",
+    "Floating WhatsApp contact button linking to +971558006787",
+    "Enquiry form uses Web3Forms API to forward submissions to hilinevoyager@gmail.com (replaces on-chain backend storage handler)",
+    "Web3Forms Access Key: a776792c-b4a2-4639-94bb-b7fdb1e1b449 (linked to hilinevoyager@gmail.com)"
+  ],
+  "known_issues": [
+    "Hero subheadline text has low contrast against the dark overlay background — fix font color for readability"
+  ],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-implement-a-dark-executive-visual-theme-across-the-entire-site-deep-charcoal-dark-graphite-background-1a1a1a-or-similar-soft-off-white-typography-f0ede8-or-similar-subtle-silver-and-muted-beige-accents-use-a-clean-serif-font-e-g-playfair-display-or-similar-for-headings-and-a-modern-sans-serif-e-g-inter-or-similar-for-body-text-apply-generous-whitespace-strong-typographic-hierarchy-and-restrained-spacing-throughout-no-gold-gradients-no-loud-claims-no-excessive-animations",
+      "title": "Implement a dark, executive visual theme across the entire site: deep charcoal/dark graphite background (#1a1a1a or similar), soft off-white typography (#f0ede8 or similar), subtle silver and muted beige accents. Use a clean serif font (e.g., Playfair Display or similar) for headings and a modern sans-serif (e.g., Inter or similar) for body text. Apply generous whitespace, strong typographic hierarchy, and restrained spacing throughout. No gold gradients, no loud claims, no excessive animations.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-sticky-minimal-navigation-bar-with-the-brand-name-hiline-voyager-on-the-left-and-five-links-on-the-right-home-services-booking-about-contact-on-mobile-collapse-to-a-hamburger-menu-the-nav-must-be-transparent-over-the-hero-and-transition-to-a-solid-dark-background-on-scroll",
+      "title": "Build a sticky minimal navigation bar with the brand name 'Hiline Voyager' on the left and five links on the right: Home, Services, Booking, About, Contact. On mobile, collapse to a hamburger menu. The nav must be transparent over the hero and transition to a solid dark background on scroll.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-hero-section-with-a-full-viewport-background-using-the-generated-hero-image-hero-bg-dim-1920x1080-jpg-overlay-a-dark-semi-transparent-gradient-display-the-headline-curated-chauffeur-experiences-uae-in-a-large-serif-font-the-subheadline-seamless-airport-arrivals-private-mobility-and-bespoke-leisure-arrangements-in-a-lighter-weight-and-two-cta-buttons-primary-plan-your-arrival-subtle-outlined-or-muted-fill-and-secondary-enquire-now-ghost-text-style-no-flashy-animations-only-a-gentle-fade-in-on-load",
+      "title": "Create the Hero section with a full-viewport background using the generated hero image (hero-bg.dim_1920x1080.jpg). Overlay a dark semi-transparent gradient. Display the headline 'Curated Chauffeur & Experiences – UAE' in a large serif font, the subheadline 'Seamless airport arrivals, private mobility, and bespoke leisure arrangements.' in a lighter weight, and two CTA buttons: primary 'Plan Your Arrival' (subtle outlined or muted fill) and secondary 'Enquire Now' (ghost/text style). No flashy animations — only a gentle fade-in on load.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-services-section-with-four-refined-service-blocks-displayed-in-a-2-2-grid-stacking-to-single-column-on-mobile-each-block-shows-a-minimal-icon-or-thin-horizontal-rule-accent-a-short-heading-and-a-one-sentence-description-no-pricing-no-vehicle-listings-content-1-airport-transfers-discreet-arrival-and-departure-coordination-across-uae-airports-2-private-chauffeur-trip-based-full-day-or-multi-day-exclusive-arrangements-3-desert-experiences-curated-desert-journeys-with-seamless-planning-4-private-yacht-charters-refined-yacht-experiences-private-or-shared",
+      "title": "Create the Services section with four refined service blocks displayed in a 2×2 grid (stacking to single column on mobile). Each block shows a minimal icon or thin horizontal rule accent, a short heading, and a one-sentence description. No pricing, no vehicle listings. Content: (1) Airport Transfers – 'Discreet arrival and departure coordination across UAE airports.' (2) Private Chauffeur – 'Trip-based, full-day, or multi-day exclusive arrangements.' (3) Desert Experiences – 'Curated desert journeys with seamless planning.' (4) Private Yacht Charters – 'Refined yacht experiences, private or shared.'",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-experience-section-with-a-calm-centered-layout-display-the-five-bullet-points-as-a-refined-list-with-minimal-iconography-thin-dash-or-dot-discreet-coordination-professional-chauffeurs-priority-response-flexible-scheduling-seamless-planning-keep-wording-exactly-as-specified-no-sub-descriptions-needed",
+      "title": "Create 'The Experience' section with a calm, centered layout. Display the five bullet points as a refined list with minimal iconography (thin dash or dot): Discreet coordination, Professional chauffeurs, Priority response, Flexible scheduling, Seamless planning. Keep wording exactly as specified. No sub-descriptions needed.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-booking-enquiry-section-with-a-clean-premium-form-store-enquiry-submissions-in-the-backend-fields-full-name-required-whatsapp-number-required-email-address-required-service-required-dropdown-airport-transfer-private-chauffeur-desert-experience-yacht-charter-arrival-date-arrival-time-pickup-location-drop-location-number-of-guests-additional-notes-on-successful-submission-display-the-message-thank-you-our-coordination-team-will-confirm-availability-shortly-do-not-imply-instant-booking-anywhere",
+      "title": "Build a Booking / Enquiry section with a clean, premium form. Store enquiry submissions in the backend. Fields: Full Name (required), WhatsApp Number (required), Email Address (required), Service Required (dropdown: Airport Transfer, Private Chauffeur, Desert Experience, Yacht Charter), Arrival Date, Arrival Time, Pickup Location, Drop Location, Number of Guests, Additional Notes. On successful submission, display the message: 'Thank you. Our coordination team will confirm availability shortly.' Do not imply instant booking anywhere.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-about-section-with-a-short-centered-paragraph-hiline-voyager-coordinates-private-mobility-and-curated-leisure-services-across-the-uae-focused-on-seamless-planning-and-discreet-guest-experiences-use-the-serif-heading-about-above-the-paragraph-no-exaggerated-claims-or-additional-marketing-copy",
+      "title": "Create the About section with a short centered paragraph: 'Hiline Voyager coordinates private mobility and curated leisure services across the UAE, focused on seamless planning and discreet guest experiences.' Use the serif heading 'About' above the paragraph. No exaggerated claims or additional marketing copy.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-contact-section-displaying-whatsapp-971558006787-as-a-clickable-wa-me-link-email-hilinevoyager-gmail-com-as-a-mailto-link-and-location-dubai-uae-layout-is-clean-and-minimal-no-map-embed-needed-add-a-floating-whatsapp-button-fixed-to-the-bottom-right-corner-of-every-page-that-opens-wa-me-971558006787-in-a-new-tab-the-floating-button-should-use-the-whatsapp-green-color-as-the-only-brand-color-exception-on-the-dark-site",
+      "title": "Create the Contact section displaying: WhatsApp +971558006787 (as a clickable wa.me link), Email hilinevoyager@gmail.com (as a mailto link), and Location: Dubai, UAE. Layout is clean and minimal — no map embed needed. Add a floating WhatsApp button fixed to the bottom-right corner of every page that opens wa.me/971558006787 in a new tab. The floating button should use the WhatsApp green color as the only brand-color exception on the dark site.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-site-is-fully-mobile-optimized-all-sections-must-be-responsive-navigation-collapses-to-hamburger-service-grid-stacks-to-single-column-form-fields-stack-vertically-and-typography-scales-appropriately-spacing-must-remain-generous-on-all-breakpoints-the-floating-whatsapp-button-must-remain-accessible-and-not-overlap-form-submission-buttons-on-mobile",
+      "title": "Ensure the site is fully mobile-optimized. All sections must be responsive: navigation collapses to hamburger, service grid stacks to single column, form fields stack vertically, and typography scales appropriately. Spacing must remain generous on all breakpoints. The floating WhatsApp button must remain accessible and not overlap form submission buttons on mobile.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-generated-hero-background-image-hero-bg-dim-1920x1080-jpg-and-services-section-background-image-services-bg-dim-1920x600-jpg-as-static-assets-from-frontend-public-assets-generated",
+      "title": "Render the generated hero background image (hero-bg.dim_1920x1080.jpg) and services section background image (services-bg.dim_1920x600.jpg) as static assets from frontend/public/assets/generated/.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-hero-section-update-the-subheadline-text-colour-seamless-airport-arrivals-private-mobility-and-bespoke-leisure-arrangements-to-a-high-contrast-off-white-or-light-colour-e-g-f0ede8-or-equivalent-so-it-is-clearly-readable-against-the-dark-semi-transparent-gradient-overlay-on-the-hero-background-image",
+      "title": "In the Hero section, update the subheadline text colour ('Seamless airport arrivals, private mobility, and bespoke leisure arrangements.') to a high-contrast off-white or light colour (e.g., #f0ede8 or equivalent) so it is clearly readable against the dark semi-transparent gradient overlay on the hero background image.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-backend-based-form-submission-in-bookingform-tsx-with-a-web3forms-api-integration-on-form-submission-post-the-enquiry-data-to-https-api-web3forms-com-submit-with-the-recipient-email-set-to-hilinevoyager-gmail-com-using-web3forms-free-public-api-include-all-existing-form-fields-full-name-whatsapp-number-email-address-service-required-arrival-date-arrival-time-pickup-location-drop-location-number-of-guests-and-additional-notes-on-successful-submission-http-200-from-web3forms-display-the-existing-success-message-thank-you-our-coordination-team-will-confirm-availability-shortly-on-failure-display-a-concise-error-message-prompting-the-user-to-try-again-or-contact-via-whatsapp",
+      "title": "Replace the current backend-based form submission in BookingForm.tsx with a Web3Forms API integration. On form submission, POST the enquiry data to https://api.web3forms.com/submit with the recipient email set to hilinevoyager@gmail.com using Web3Forms' free public API. Include all existing form fields: Full Name, WhatsApp Number, Email Address, Service Required, Arrival Date, Arrival Time, Pickup Location, Drop Location, Number of Guests, and Additional Notes. On successful submission (HTTP 200 from Web3Forms), display the existing success message: 'Thank you. Our coordination team will confirm availability shortly.' On failure, display a concise error message prompting the user to try again or contact via WhatsApp.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-bookingform-tsx-update-the-web3forms-access-key-field-value-to-a776792c-b4a2-4639-94bb-b7fdb1e1b449-so-that-all-enquiry-form-submissions-are-correctly-delivered-to-hilinevoyager-gmail-com-via-the-web3forms-api",
+      "title": "In BookingForm.tsx, update the Web3Forms access_key field value to 'a776792c-b4a2-4639-94bb-b7fdb1e1b449' so that all enquiry form submissions are correctly delivered to hilinevoyager@gmail.com via the Web3Forms API.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Hero section with headline, subheadline, and two CTA buttons",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Services section with four blocks: Airport Transfers, Private Chauffeur, Desert Experiences, Yacht Charters",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "The Experience section with calm bullet points",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Enquiry form with fields: name, WhatsApp, email, service dropdown, dates, locations, guests, notes",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "About section with short refined brand description",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Contact section with WhatsApp, email, location, and floating WhatsApp button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Navigation menu: Home, Services, Booking, About, Contact",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Implement backend storage for enquiry form submissions. Create a Motoko actor with a data structure capturing all form fields: fullName, whatsappNumber, email, serviceRequired, arrivalDate, arrivalTime, pickupLocation, dropLocation, numberOfGuests, additionalNotes, and a timestamp. Expose a submitEnquiry update function and an admin getEnquiries query function.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Replace backend form handler with Web3Forms API integration so enquiry submissions are forwarded directly to hilinevoyager@gmail.com",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Update Web3Forms integration to use the actual Access Key a776792c-b4a2-4639-94bb-b7fdb1e1b449 so enquiry submissions are delivered to hilinevoyager@gmail.com",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Hiline Voyager",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

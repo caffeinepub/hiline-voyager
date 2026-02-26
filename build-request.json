@@ -1,0 +1,41 @@
+{
+  "kind": "build_request",
+  "title": "Update Web3Forms Access Key in BookingForm",
+  "projectName": "Hiline Voyager",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-14",
+      "text": "In BookingForm.tsx, update the Web3Forms access_key field value to 'a776792c-b4a2-4639-94bb-b7fdb1e1b449' so that all enquiry form submissions are correctly delivered to hilinevoyager@gmail.com via the Web3Forms API.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "a776792c-b4a2-4639-94bb-b7fdb1e1b449"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The access_key value in the Web3Forms POST payload in BookingForm.tsx is exactly 'a776792c-b4a2-4639-94bb-b7fdb1e1b449'.",
+        "Submitting the enquiry form results in a successful HTTP 200 response from https://api.web3forms.com/submit.",
+        "The success message 'Thank you. Our coordination team will confirm availability shortly.' is displayed after a successful submission.",
+        "No other form logic, fields, or styling are changed."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not change any form fields, layout, or styling in BookingForm.tsx — only update the access_key value.",
+    "Do not revert to backend-based form submission.",
+    "The Web3Forms endpoint URL must remain https://api.web3forms.com/submit."
+  ],
+  "nonGoals": [
+    "Adding new form fields.",
+    "Changing the success or error message text.",
+    "Modifying any other component or backend logic."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

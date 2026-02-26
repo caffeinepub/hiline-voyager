@@ -1,0 +1,37 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-26T19:36:59.702Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 1,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-14",
+        "summary": "In BookingForm.tsx, update the Web3Forms access_key field value to 'a776792c-b4a2-4639-94bb-b7fdb1e1b449' so that all enquiry form submissions are correctly delivered to hilinevoyager@gmail.com via the Web3Forms API.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/BookingForm.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/BookingForm.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/BookingForm.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

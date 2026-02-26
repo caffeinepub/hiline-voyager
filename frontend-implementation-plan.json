@@ -1,0 +1,24 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update Web3Forms Access Key in BookingForm",
+  "requirements": [
+    {
+      "id": "REQ-14",
+      "summary": "Update the Web3Forms access_key in BookingForm.tsx to 'a776792c-b4a2-4639-94bb-b7fdb1e1b449' so all enquiry submissions are delivered to hilinevoyager@gmail.com",
+      "acceptanceCriteria": [
+        "The access_key value in the Web3Forms POST payload in BookingForm.tsx is exactly 'a776792c-b4a2-4639-94bb-b7fdb1e1b449'.",
+        "Submitting the enquiry form results in a successful HTTP 200 response from https://api.web3forms.com/submit.",
+        "The success message 'Thank you. Our coordination team will confirm availability shortly.' is displayed after a successful submission.",
+        "No other form logic, fields, or styling are changed."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BookingForm.tsx",
+          "operation": "modify",
+          "description": "Update the access_key value in the Web3Forms POST request payload from its current value to 'a776792c-b4a2-4639-94bb-b7fdb1e1b449'. Locate the fetch call to https://api.web3forms.com/submit and replace only the access_key field. Do not modify any other form fields, validation logic, state management, styling, or success/error message text."
+        }
+      ]
+    }
+  ]
+}

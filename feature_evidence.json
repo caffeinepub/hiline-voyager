@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-in-bookingform-tsx-update-the-web3forms-access-key-field-value-to-a776792c-b4a2-4639-94bb-b7fdb1e1b449-so-that-all-enquiry-form-submissions-are-correctly-delivered-to-hilinevoyager-gmail-com-via-the-web3forms-api",
+      "featureTitle": "In BookingForm.tsx, update the Web3Forms access_key field value to 'a776792c-b4a2-4639-94bb-b7fdb1e1b449' so that all enquiry form submissions are correctly delivered to hilinevoyager@gmail.com via the Web3Forms API.",
+      "files": [
+        "frontend/src/components/BookingForm.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
